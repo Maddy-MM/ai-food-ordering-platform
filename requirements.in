@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy>=2,<3
+psycopg[binary]
+argon2-cffi
+httpx
+pytest
+jinja2
+mcp>=1.12,<2
+python-dotenv

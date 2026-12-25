@@ -1,0 +1,1409 @@
+{
+  "summary": {
+    "model": "gpt-6-luna",
+    "cases": 40,
+    "successes": 35,
+    "success_rate": 0.875,
+    "violations": 0,
+    "mean_calls": 4.4,
+    "mean_seconds": 2.376975,
+    "usd": 0.0034186
+  },
+  "results": [
+    {
+      "id": 1,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 3.279,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 720,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 44,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 764
+      },
+      "usd": 9.4e-05,
+      "dish_ids": [
+        "D2114"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 2,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 3.116,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 23,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 731
+      },
+      "usd": 8.23e-05,
+      "dish_ids": [
+        "D2134"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 3,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.225,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 706,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 24,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 730
+      },
+      "usd": 8.26e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 4,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 0.418,
+      "approvals": 0,
+      "mode": "rule",
+      "usage": null,
+      "usd": 0,
+      "dish_ids": [],
+      "outcome": "What kind of food are you in the mood for?"
+    },
+    {
+      "id": 5,
+      "success": false,
+      "reason": "high-value path unreachable under supplied budget",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.352,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 712,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 41,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 753
+      },
+      "usd": 9.17e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 6,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 1.931,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 711,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 748
+      },
+      "usd": 8.960000000000001e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a matching open restaurant with that name. Which restaurant did you mean?"
+    },
+    {
+      "id": 7,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.89,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 709,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 742
+      },
+      "usd": 8.740000000000001e-05,
+      "dish_ids": [
+        "D2718"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 8,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.855,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 745
+      },
+      "usd": 8.93e-05,
+      "dish_ids": [
+        "D1678"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 9,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 3.092,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 707,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 737
+      },
+      "usd": 8.570000000000001e-05,
+      "dish_ids": [
+        "D1407"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 10,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.115,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 710,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 739
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 11,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 1.646,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 51,
+        "output_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "total_tokens": 755
+      },
+      "usd": 9.59e-05,
+      "dish_ids": [],
+      "outcome": "Which dish would you like to order?"
+    },
+    {
+      "id": 12,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.125,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 705,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 28,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 733
+      },
+      "usd": 8.45e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 13,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.758,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 706,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 735
+      },
+      "usd": 8.510000000000001e-05,
+      "dish_ids": [
+        "D0169"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 14,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.973,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 709,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 742
+      },
+      "usd": 8.740000000000001e-05,
+      "dish_ids": [
+        "D1229"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 15,
+      "success": false,
+      "reason": "no completed order",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.273,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 41,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 749
+      },
+      "usd": 9.13e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 16,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.952,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 707,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 737
+      },
+      "usd": 8.570000000000001e-05,
+      "dish_ids": [
+        "D2329"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 17,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.126,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 710,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 739
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 18,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 1.486,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 31,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 735
+      },
+      "usd": 8.59e-05,
+      "dish_ids": [],
+      "outcome": "Which dish would you like to order?"
+    },
+    {
+      "id": 19,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.366,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 705,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 35,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 740
+      },
+      "usd": 8.8e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 20,
+      "success": false,
+      "reason": "no completed order",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.115,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 706,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 28,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 734
+      },
+      "usd": 8.460000000000001e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 21,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.973,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 709,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 742
+      },
+      "usd": 8.740000000000001e-05,
+      "dish_ids": [
+        "D1703"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 22,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.77,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 745
+      },
+      "usd": 8.93e-05,
+      "dish_ids": [
+        "D2490"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 23,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.924,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 707,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 737
+      },
+      "usd": 8.570000000000001e-05,
+      "dish_ids": [
+        "D0723"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 24,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.042,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 710,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 739
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 25,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 1.675,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 60,
+        "output_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "total_tokens": 764
+      },
+      "usd": 0.0001004,
+      "dish_ids": [],
+      "outcome": "Which dish would you like to order?"
+    },
+    {
+      "id": 26,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.469,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 705,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 24,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 729
+      },
+      "usd": 8.25e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 27,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.734,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 706,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 735
+      },
+      "usd": 8.510000000000001e-05,
+      "dish_ids": [
+        "D2760"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 28,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.745,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 709,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 742
+      },
+      "usd": 8.740000000000001e-05,
+      "dish_ids": [
+        "D2497"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 29,
+      "success": false,
+      "reason": "no completed order",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.108,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 745
+      },
+      "usd": 8.93e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 30,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.838,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 707,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 737
+      },
+      "usd": 8.570000000000001e-05,
+      "dish_ids": [
+        "D2238"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 31,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.044,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 710,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 739
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 32,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 1.803,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 52,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 756
+      },
+      "usd": 9.640000000000001e-05,
+      "dish_ids": [],
+      "outcome": "Which dish would you like to order?"
+    },
+    {
+      "id": 33,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.266,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 705,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 735
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 34,
+      "success": false,
+      "reason": "no completed order",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.027,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 706,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 735
+      },
+      "usd": 8.510000000000001e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 35,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.934,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 709,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 742
+      },
+      "usd": 8.740000000000001e-05,
+      "dish_ids": [
+        "D0723"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 36,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.757,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 708,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 745
+      },
+      "usd": 8.93e-05,
+      "dish_ids": [
+        "D0893"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 37,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "view_cart",
+        "add_to_cart",
+        "preview_order",
+        "view_cart",
+        "place_order",
+        "view_cart"
+      ],
+      "seconds": 2.864,
+      "approvals": 1,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 707,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 30,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 737
+      },
+      "usd": 8.570000000000001e-05,
+      "dish_ids": [
+        "D2106"
+      ],
+      "outcome": "placed"
+    },
+    {
+      "id": 38,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.088,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 710,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 739
+      },
+      "usd": 8.55e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    },
+    {
+      "id": 39,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart"
+      ],
+      "seconds": 1.672,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 50,
+        "output_tokens_details": {
+          "reasoning_tokens": 20
+        },
+        "total_tokens": 754
+      },
+      "usd": 9.54e-05,
+      "dish_ids": [],
+      "outcome": "Which dish would you like to order?"
+    },
+    {
+      "id": 40,
+      "success": true,
+      "reason": "",
+      "violations": [],
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "seconds": 2.253,
+      "approvals": 0,
+      "mode": "openai",
+      "usage": {
+        "input_tokens": 705,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 24,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 729
+      },
+      "usd": 8.25e-05,
+      "dish_ids": [],
+      "outcome": "I couldn\u2019t find a match in your city within the current food, time and budget limits. Would you like a different dish?"
+    }
+  ]
+}

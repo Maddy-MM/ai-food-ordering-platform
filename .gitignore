@@ -1,0 +1,32 @@
+.venv/
+.uvcache/
+.pgtools/
+.inspector/
+.pgdata/
+.env*
+*.db*
+__pycache__/
+.pytest_cache/
+dataset.zip
+data/
+
+# Local notes and working files
+/AGENTS.md
+/guide/
+/guide.md
+/task.md
+/plan.md
+/eval-pilot.json
+/eval-subset.json
+/.vscode/
+/.idea/
+.DS_Store
+
+# Retired design assets
+/static/biryani.png
+/static/genie.png
+/static/bricolage-grotesque*
+/static/icons/cake-slice.svg
+/static/icons/cooking-pot.svg
+/static/icons/flame.svg
+/static/icons/leaf.svg

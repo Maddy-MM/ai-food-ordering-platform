@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twiggy Genie · Food ordering</title>
+<link rel="preload" href="/static/feast.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="/static/genie.css?v=5">
+<link rel="icon" href="/static/mark.svg">
+<script src="/static/genie.js?v=5" defer></script>
+</head>
+<body class="browsing">
+{% macro icon(name) -%}<i aria-hidden="true" style="--icon:url('/static/icons/{{name}}.svg')"></i>{%- endmacro %}
+<header><nav>
+  <a class="brand" href="/"><img src="/static/mark.svg" alt="">Twiggy <span>Genie</span></a>
+  <button id="location">{{icon('map-pin')}}<span id="city">Bengaluru</span>{{icon('chevron-down')}}</button>
+  <div class="spacer"></div>
+  <button id="restart">{{icon('square-pen')}}<span>New chat</span></button>
+  <button id="mobileCart" aria-controls="cartDrawer" aria-haspopup="dialog">{{icon('shopping-bag')}}<span>Cart · 0</span></button>
+  <button id="account">{{icon('circle-user-round')}}<span>Sign in</span></button>
+</nav></header>
+<main>
+<section class="chat" aria-label="Chat with Genie">
+ <div id="history">
+  <div id="welcome">
+   <div class="hero">
+    <div class="copy"><div class="eyebrow">Your dining concierge</div>
+    <h1>What are you<br><em>craving?</em></h1>
+    <p>Tell me your tastes, budget or dietary needs.</p></div>
+ <div class="composer">
+  <form id="compose">{{icon("sparkles")}}<textarea aria-label="Message Genie" rows="1" maxlength="800" placeholder="Ask Genie for a meal…" required></textarea>
+  <button aria-label="Send message" class="primary">{{icon('arrow-up')}}</button></form>
+  <div class="foot">{{icon('shield-check')}} You approve every order <span>·</span> Simulated delivery</div>
+ </div>
+   </div>
+   <div class="inspiration">
+    <h2>Try asking Genie</h2>
+    <button id="quickPrefs">{{icon('sliders-horizontal')}}<span>Meal preferences</span></button>
+   </div>
+   <div class="suggestions">
+    {% for title,query in [('Something spicy','Something spicy under ₹300'),('Biryani for two','Find biryani for two'),('Light & healthy','Show me healthy vegetarian food'),('A sweet treat','Find a dessert under ₹200')] %}
+     <button data-query="{{query}}"><span>{{title}}</span>{{icon('arrow-up-right')}}</button>
+    {% endfor %}
+   </div>
+  </div>
+  <div id="messages" role="log" aria-live="polite"></div>
+ </div>
+</section>
+<aside id="cart">
+ <div class="cartHead">{{icon('shopping-bag')}}<h2>Your cart</h2><span id="badge" aria-live="polite">0</span><button id="closeCart" aria-label="Close cart">{{icon('x')}}</button></div>
+ <div class="empty" id="empty">
+  <svg class="cloche" aria-hidden="true" viewBox="0 0 144 105" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="72" cy="91" rx="55" ry="3" fill="#eee8d9" stroke="none"/>
+    <path d="M25 77a47 47 0 0 1 94 0M33 70q4-20 22-28M59 40l3-1M68 30q-7-10 4-10t4 10M14 77h116l-9 7H23zM33 87h78"/>
+    <path d="M102 20q9 0 9-10 0 10 9 10-9 0-9 10 0-10-9-10ZM13 47q6 0 6-7 0 7 6 7-6 0-6 7 0-7-6-7ZM35 22l5 6m-12 3 6 3m13-16 1 6"/>
+  </svg>
+  <h3>Your cart is empty</h3>
+  <p>Choose a dish from Genie’s<br>suggestions to get started.</p>
+ </div>
+ <div id="lines"></div>
+ <div id="summary" hidden>
+   <div class="total"><strong>Total</strong><strong id="cost"></strong></div>
+   <p id="eta"></p><button class="primary wide" data-query="Review order">Review order {{icon('arrow-right')}}</button>
+ </div>
+ <button class="preferences" id="preferences">{{icon('sliders-horizontal')}}<span>Meal preferences<small id="profile"></small></span>{{icon('chevron-right')}}</button>
+</aside>
+</main>
+<dialog id="cartDrawer" aria-label="Your cart"></dialog>
+<dialog id="auth">
+ <button id="close" aria-label="Close">{{icon('x')}}</button>
+ <h2 id="heading"></h2><p id="hint"></p>
+ <form id="identity">
+  <label class="credentials">Username<input name="username" autocomplete="username" minlength="3" maxlength="48" pattern="[a-zA-Z0-9_.\-]+"></label>
+  <label class="credentials">Password<input type="password" name="password" minlength="8" maxlength="256" autocomplete="current-password"></label>
+  <label class="signup">Delivery address<input name="address" maxlength="300" autocomplete="street-address"></label>
+  <label class="prefs">City<select name="city">{% for city in cities %}<option>{{city}}</option>{% endfor %}</select></label>
+  <label class="prefs">Diet<select name="diet"><option value="veg">Vegetarian</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option></select></label>
+  <label class="prefs">Budget (₹)<input type="number" name="budget" min="0" max="2147483647" value="500"></label>
+  <label class="prefs">Allergies (comma separated)<input name="allergens" placeholder="e.g. peanuts, dairy"></label>
+  <p role="alert" id="problem"></p>
+  <button class="primary wide" id="submitAuth">Sign in</button>
+ </form>
+ <button id="switch"></button>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</body></html>
