@@ -22,6 +22,20 @@ REST commerce routes ---------------------> commerce.py <---+
 - [commerce.py](commerce.py) applies the same rules for REST and MCP. It filters actual dishes, omits untrusted restaurant descriptions, checks dietary and allergen labels, and keeps tighter limits on cart edits. Distance to the supplied coordinates or city reference point determines travel time at 25 km/h. The slowest preparation time sets the kitchen estimate.
 - [db.py](db.py) defines restaurants, dishes, users, sessions, locations, carts and orders. [seed.py](seed.py) checks the archive fingerprint and refreshes catalogue rows by their original IDs. Receipts preserve historical prices.
 
+## Data model
+
+| Data | Relationships and purpose |
+| --- | --- |
+| Restaurants and dishes | Each restaurant has many dishes. Dishes carry price, dietary labels, allergens and prep time. |
+| Users, locations and sessions | A user owns saved locations and sessions. Each session stores a token digest and expiry. |
+| Carts and orders | Each user has at most one active cart and can have multiple orders. An order receipt captures the price and items at purchase time. |
+
+## Trade-offs
+
+- SQLite keeps local setup simple. Hosted PostgreSQL preserves accounts, carts and orders across deploys and allows row-level checkout locks.
+- A single worker keeps the current dialogue in memory without a separate service. A restart clears that dialogue while database records persist.
+- Straight-line ETA keeps the demo independent of mapping services. It estimates travel time without route or traffic data.
+
 ## Approval and concurrency
 
 The browser receives a random review reference tied to the latest server-side preview. An explicit affirmative reply must return that reference. An intervening turn clears it. External clients are responsible for asking their own users before invoking placement.

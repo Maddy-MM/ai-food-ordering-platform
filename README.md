@@ -21,11 +21,34 @@ Open [Genie](http://127.0.0.1:8000/) or the [API reference](http://127.0.0.1:800
 
 ## Configure Genie
 
+Copy [the example environment file](.env.example) to `.env` if you want to configure the model. Keep a blank key to use the local fallback.
+
 Set `OPENAI_API_KEY` in a private project-root `.env` or server environment and restart Uvicorn. The production default is `gpt-6-luna`. Set `OPENAI_MODEL` to override it. Genie sends the current request, previous request and cart item names to the API. The [OpenAI function calling guide](https://developers.openai.com/api/docs/guides/function-calling) describes this structured step. A limited local parser handles missing credentials or failed model calls, with the fallback visible in the trace.
 
 Choose **Something spicy**, add a dish, then type “make it two.” Check the total and respond to the latest review. If the total exceeds your limit, review the unchanged cart. Only approve a simulated order when ready. Try tracking and cancellation within the first minute.
 
 Use a single worker for this prototype. Chat context is held in server memory while the database stores orders and carts. Model-backed public hosting needs appropriate usage controls before sharing the provider account.
+
+## Test access
+
+On the public homepage, start as a guest to try Genie immediately. To test sign-in and saved carts, use **Create account** with a unique test username and password, then sign out and sign back in with the same credentials. Create a new guest token using the endpoint below for automated API and MCP testing.
+
+## Feature status
+
+| Feature | Status |
+| --- | --- |
+| Search and recommendations with diet, allergen, budget and ETA constraints | Implemented and tested |
+| Account creation, sign-in and carts | Implemented and tested |
+| Eight authenticated MCP ordering tools | Verified with MCP Inspector and the Python SDK |
+| Explicit checkout approval, tracking and cancellation | Tested with simulated orders |
+| Saved conversations across refreshes | Planned |
+
+## AI usage log
+
+| Where AI was used | What it helped with | Verification |
+| --- | --- | --- |
+| Development | OpenAI Codex assisted with implementation, tests, UI, and documentation. | Automated tests, MCP client checks, and hosted smoke tests are described below. |
+| Runtime | GPT-6 Luna turns natural-language requests into structured intents. | The live evaluation below records model usage and checks the resulting recommendations and orders. Backend rules enforce constraints and approvals. |
 
 ## Obtain a test token
 

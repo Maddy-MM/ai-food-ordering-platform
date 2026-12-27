@@ -4,6 +4,7 @@
 .inspector/
 .pgdata/
 .env*
+!/.env.example
 *.db*
 __pycache__/
 .pytest_cache/
@@ -30,3 +31,4 @@ data/
 /static/icons/cooking-pot.svg
 /static/icons/flame.svg
 /static/icons/leaf.svg
+/twiggy-genie-problem-statement.md
