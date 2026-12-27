@@ -120,6 +120,6 @@ Five cases remained incomplete. Case 5 requested a high-value test with a ₹400
 
 ## Hosting
 
-[Render blueprint](render.yaml) targets a free web service and free PostgreSQL database. Set the OpenAI key as a host secret. The start command seeds the database before launching a single worker. Free services sleep after 15 minutes of inactivity and free PostgreSQL expires after 30 days. [Render limitations](https://render.com/docs/free)
+[Render blueprint](render.yaml) targets a free web service in Singapore. The live app uses Neon Free PostgreSQL in Singapore. Set `DATABASE_URL` privately with the `postgresql+psycopg://` driver and TLS enabled, and set `OPENAI_API_KEY` as a separate secret. The start command seeds the database and launches a single worker. Render web services can sleep after 15 minutes of inactivity. Neon compute wakes on demand within its Free plan quotas. [Render limits](https://render.com/docs/free) · [Neon limits](https://neon.com/docs/introduction/plans)
 
 The deployment check passed over public HTTPS for all 14 API operations and eight MCP tools, including two simulated orders that were tracked and cancelled. The 40-case live model evaluation ran locally. See [architecture](ARCHITECTURE.md) for storage, approval and concurrency decisions.

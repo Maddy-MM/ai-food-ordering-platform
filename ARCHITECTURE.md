@@ -1,6 +1,6 @@
 # Twiggy Genie architecture
 
-A single FastAPI application serves the Jinja2 page, account and commerce routes, streaming chat and the authenticated Streamable HTTP MCP endpoint. The local default uses SQLite. The hosting blueprint uses PostgreSQL through SQLAlchemy Core and psycopg.
+A single FastAPI application serves the Jinja2 page, account and commerce routes, streaming chat and the authenticated Streamable HTTP MCP endpoint. The local default uses SQLite. The Render service connects to Neon PostgreSQL in Singapore over TLS through SQLAlchemy Core and psycopg.
 
 ```text
 Browser -> /api/chat -> Genie -> in-process HTTP client -> /mcp
